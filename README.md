@@ -4,13 +4,11 @@
 
 </div>
 
-<div align="center">
+<br>
 
-<table border="0" style="border: none; border-collapse: collapse;">
-<tr style="border: none;">
-<td width="60%" align="left" style="border: none;">
+<img align="right" height="180" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExY2pxb3djaGh6cXF0YjB3cDYwYW9nNGFyMWNwMGJyaDhyZG10aWI5cyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l2Sq72gPlwox4o2n6/giphy.gif" />
 
-<h2>Hey! I'm Patricio</h2>
+<h3>Hey! I'm Patricio</h3>
 
 <p>
 I'm a Full Stack Developer focused on building scalable web applications,
@@ -23,19 +21,11 @@ clean architectures and reliable backend systems.
   </a>
 </p>
 
-</td>
+<br clear="right">
 
-<td width="40%" align="center" style="border: none;">
+<h2>Daily Technologies</h2>
 
-<img height="180" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExY2pxb3djaGh6cXF0YjB3cDYwYW9nNGFyMWNwMGJyaDhyZG10aWI5cyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l2Sq72gPlwox4o2n6/giphy.gif" />
-
-</td>
-</tr>
-</table>
-
-<h2 align="left" style="margin-top: 45px; margin-bottom: 25px;">Daily Technologies</h2>
-
-<div align="center" style="margin-bottom: 45px;">
+<div align="center">
 
 <img src="https://skillicons.dev/icons?i=ts" height="48" alt="TypeScript" />
 &nbsp;&nbsp;
@@ -71,25 +61,21 @@ clean architectures and reliable backend systems.
 
 </div>
 
-<h2 align="left" style="margin-top: 45px; margin-bottom: 25px;">About Me</h2>
-
-<div align="left" style="font-size: 16px;">
+<h2>About Me</h2>
 
 <p>
 I'm 22 years old, based in Buenos Aires, Argentina, and currently studying Computer Engineering. I've been working as a Full Stack Developer since May 2025, building web applications, APIs and reliable backend systems. Currently, I'm expanding my knowledge in Artificial Intelligence, with a focus on LLMs, embeddings, vector databases, RAG and Tool Calling, and exploring how these technologies can be integrated into real-world applications.
 </p>
 
-</div>
+<h2>GitHub Stats</h2>
 
-<h2 align="left" style="margin-top: 45px; margin-bottom: 25px;">GitHub Stats</h2>
-
-<div align="center" style="margin-bottom: 45px;">
+<div align="center">
 
 <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=PatricioRodriguez080&theme=tokyonight&hide_border=true" />
 
 </div>
 
-</div>
+<br>
 
 <div align="center">
 
