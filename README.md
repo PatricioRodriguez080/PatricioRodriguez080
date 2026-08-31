@@ -4,17 +4,15 @@
 
 </div>
 
-<div style="margin: 0 5%;">
-
 <div align="center">
 
-<div style="display: flex; align-items: center; justify-content: center; margin: 35px 0 45px;">
-
-<div align="left" style="width: 60%;">
+<table border="0" style="border: none; border-collapse: collapse;">
+<tr style="border: none;">
+<td width="60%" align="left" style="border: none;">
 
 <h2>Hey! I'm Patricio</h2>
 
-<p style="font-size: 16px;">
+<p>
 I'm a Full Stack Developer focused on building scalable web applications,
 clean architectures and reliable backend systems.
 </p>
@@ -25,19 +23,17 @@ clean architectures and reliable backend systems.
   </a>
 </p>
 
-</div>
+</td>
 
-<div style="width: 40%;">
+<td width="40%" align="center" style="border: none;">
 
 <img height="180" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExY2pxb3djaGh6cXF0YjB3cDYwYW9nNGFyMWNwMGJyaDhyZG10aWI5cyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l2Sq72gPlwox4o2n6/giphy.gif" />
 
-</div>
+</td>
+</tr>
+</table>
 
-</div>
-
-</div>
-
-<h2 style="margin-top: 45px; margin-bottom: 25px;">Daily Technologies</h2>
+<h2 align="left" style="margin-top: 45px; margin-bottom: 25px;">Daily Technologies</h2>
 
 <div align="center" style="margin-bottom: 45px;">
 
@@ -75,9 +71,9 @@ clean architectures and reliable backend systems.
 
 </div>
 
-<h2 style="margin-top: 45px; margin-bottom: 25px;">About Me</h2>
+<h2 align="left" style="margin-top: 45px; margin-bottom: 25px;">About Me</h2>
 
-<div style="font-size: 16px;">
+<div align="left" style="font-size: 16px;">
 
 <p>
 I'm 22 years old, based in Buenos Aires, Argentina, and currently studying Computer Engineering. I've been working as a Full Stack Developer since May 2025, building web applications, APIs and reliable backend systems. Currently, I'm expanding my knowledge in Artificial Intelligence, with a focus on LLMs, embeddings, vector databases, RAG and Tool Calling, and exploring how these technologies can be integrated into real-world applications.
@@ -85,7 +81,7 @@ I'm 22 years old, based in Buenos Aires, Argentina, and currently studying Compu
 
 </div>
 
-<h2 style="margin-top: 45px; margin-bottom: 25px;">GitHub Stats</h2>
+<h2 align="left" style="margin-top: 45px; margin-bottom: 25px;">GitHub Stats</h2>
 
 <div align="center" style="margin-bottom: 45px;">
 
