@@ -6,7 +6,7 @@
 
 <br>
 
-<img align="right" height="180" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExY2pxb3djaGh6cXF0YjB3cDYwYW9nNGFyMWNwMGJyaDhyZG10aWI5cyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l2Sq72gPlwox4o2n6/giphy.gif" />
+<img align="right" hspace="20" height="180" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExY2pxb3djaGh6cXF0YjB3cDYwYW9nNGFyMWNwMGJyaDhyZG10aWI5cyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l2Sq72gPlwox4o2n6/giphy.gif" />
 
 <h3>Hey! I'm Patricio</h3>
 
