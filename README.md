@@ -37,8 +37,6 @@ clean architectures and reliable backend systems.
 &nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=docker" height="48" alt="Docker" />
 &nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=aws" height="48" alt="AWS" />
-&nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=react" height="48" alt="React" />
 &nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=nextjs" height="48" alt="Next.js" />
